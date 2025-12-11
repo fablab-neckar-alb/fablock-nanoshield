@@ -1,0 +1,10 @@
+*.gbr
+*.7z
+*.drl
+*.net
+*.xml
+*.zip
+*.csv
+*-cache
+*.gbrjob
+\#auto_saved_files\#

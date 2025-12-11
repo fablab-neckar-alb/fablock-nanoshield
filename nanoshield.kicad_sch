@@ -5,7 +5,10 @@
   (paper "A4")
 
   (title_block
-    (date "sam. 04 avril 2015")
+    (title "Nanoshield")
+    (date "2025-12-12")
+    (rev "1.0")
+    (company "Fablab Neckar-Alb e.V.")
   )
 
   (lib_symbols

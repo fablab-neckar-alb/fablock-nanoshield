@@ -6,7 +6,10 @@
 
   (paper "A4")
   (title_block
-    (date "sam. 04 avril 2015")
+    (title "Nanoshield")
+    (date "2025-12-12")
+    (rev "1.0")
+    (company "Fablab Neckar-Alb e.V.")
   )
 
   (layers
@@ -48,6 +51,7 @@
     )
     (pad_to_mask_clearance 0)
     (aux_axis_origin 100.076 150.114)
+    (grid_origin 100.076 150.114)
     (pcbplotparams
       (layerselection 0x00010f0_ffffffff)
       (disableapertmacros false)
@@ -118,13 +122,13 @@
   (net 32 "/D3")
   (net 33 "Net-(D70-Pad2)")
   (net 34 "Net-(D71-Pad2)")
-  (net 35 "Net-(J40-Pad2)")
+  (net 35 "Net-(Q40-Pad3)")
   (net 36 "Net-(J41-Pad2)")
   (net 37 "Net-(J50-Pad2)")
   (net 38 "Net-(J51-Pad2)")
   (net 39 "Net-(J60-Pad2)")
-  (net 40 "Net-(Q40-Pad1)")
-  (net 41 "Net-(Q41-Pad1)")
+  (net 40 "Net-(R40-Pad2)")
+  (net 41 "Net-(R41-Pad2)")
   (net 42 "Net-(Q60-Pad1)")
 
   (footprint "Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2" (layer "F.Cu")
@@ -301,7 +305,7 @@
     (pad "1" thru_hole roundrect (at 0 0 180) (size 1.8 3.6) (drill 1.2) (layers *.Cu *.Mask) (roundrect_rratio 0.1388888889)
       (net 3 "VCC") (pinfunction "Pin_1") (pintype "passive") (tstamp f8efe710-981d-4104-8b76-4fc9ba3a7618))
     (pad "2" thru_hole oval (at 3.5 0 180) (size 1.8 3.6) (drill 1.2) (layers *.Cu *.Mask)
-      (net 35 "Net-(J40-Pad2)") (pinfunction "Pin_2") (pintype "passive") (tstamp f245b911-79d7-49f5-ad80-857dcde77aa6))
+      (net 35 "Net-(Q40-Pad3)") (pinfunction "Pin_2") (pintype "passive") (tstamp f245b911-79d7-49f5-ad80-857dcde77aa6))
     (pad "3" thru_hole oval (at 7 0 180) (size 1.8 3.6) (drill 1.2) (layers *.Cu *.Mask)
       (net 1 "GND") (pinfunction "Pin_3") (pintype "passive") (tstamp 256fe118-4c17-4de0-88dc-26f04f81be9a))
     (model "${KICAD6_3DMODEL_DIR}/Connector_Phoenix_MC.3dshapes/PhoenixContact_MCV_1,5_3-G-3.5_1x03_P3.50mm_Vertical.wrl"
@@ -1566,7 +1570,7 @@
     (pad "1" thru_hole circle (at 0 0 270) (size 1.6 1.6) (drill 0.8) (layers *.Cu *.Mask)
       (net 19 "/D2") (pintype "passive") (tstamp 75ccf4bc-bd0b-45f3-bc6f-5e67b12fd1e9))
     (pad "2" thru_hole oval (at 12.7 0 270) (size 1.6 1.6) (drill 0.8) (layers *.Cu *.Mask)
-      (net 41 "Net-(Q41-Pad1)") (pintype "passive") (tstamp a99c3343-da68-46e6-a033-79ed64a6abc2))
+      (net 41 "Net-(R41-Pad2)") (pintype "passive") (tstamp a99c3343-da68-46e6-a033-79ed64a6abc2))
     (model "${KICAD6_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.wrl"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
@@ -1903,11 +1907,11 @@
     (fp_line (start -0.65 1.45) (end -0.65 -1.125) (layer "F.Fab") (width 0.1) (tstamp 899712fc-55c3-423e-9dbe-982a07284854))
     (fp_line (start -0.65 -1.125) (end -0.325 -1.45) (layer "F.Fab") (width 0.1) (tstamp affacdf4-bce9-4968-aca2-d0372b3f5178))
     (pad "1" smd roundrect (at -0.9375 -0.95 270) (size 1.475 0.6) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
-      (net 40 "Net-(Q40-Pad1)") (pinfunction "G") (pintype "input") (tstamp 46b2fb2f-faca-4023-b49f-aafb36691706))
+      (net 40 "Net-(R40-Pad2)") (pinfunction "G") (pintype "input") (tstamp 46b2fb2f-faca-4023-b49f-aafb36691706))
     (pad "2" smd roundrect (at -0.9375 0.95 270) (size 1.475 0.6) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 1 "GND") (pinfunction "S") (pintype "passive") (tstamp 15b9c0f9-0a4c-4426-a83b-5a201a74adf2))
     (pad "3" smd roundrect (at 0.9375 0 270) (size 1.475 0.6) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
-      (net 35 "Net-(J40-Pad2)") (pinfunction "D") (pintype "passive") (tstamp 1746809c-8b76-433e-ab25-d6e732d3beaa))
+      (net 35 "Net-(Q40-Pad3)") (pinfunction "D") (pintype "passive") (tstamp 1746809c-8b76-433e-ab25-d6e732d3beaa))
     (model "${KICAD6_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.wrl"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
@@ -2092,7 +2096,7 @@
     (fp_line (start -0.325 -1.45) (end 0.65 -1.45) (layer "F.Fab") (width 0.1) (tstamp bca06b68-3f2f-4a9f-aa5f-1f749bd8a26b))
     (fp_line (start -0.65 -1.125) (end -0.325 -1.45) (layer "F.Fab") (width 0.1) (tstamp daa24dae-5713-4c7c-916f-b4ca88473e54))
     (pad "1" smd roundrect (at -0.9375 -0.95 270) (size 1.475 0.6) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
-      (net 41 "Net-(Q41-Pad1)") (pinfunction "G") (pintype "input") (tstamp b21ab546-efd1-4a48-94e3-c85399208d6e))
+      (net 41 "Net-(R41-Pad2)") (pinfunction "G") (pintype "input") (tstamp b21ab546-efd1-4a48-94e3-c85399208d6e))
     (pad "2" smd roundrect (at -0.9375 0.95 270) (size 1.475 0.6) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
       (net 1 "GND") (pinfunction "S") (pintype "passive") (tstamp 2a202830-47c7-4c63-ad31-e8bbe9824dad))
     (pad "3" smd roundrect (at 0.9375 0 270) (size 1.475 0.6) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25)
@@ -2298,7 +2302,7 @@
     (pad "1" thru_hole circle (at 0 0 270) (size 1.6 1.6) (drill 0.8) (layers *.Cu *.Mask)
       (net 32 "/D3") (pintype "passive") (tstamp 6a11bc35-838b-40a5-bc7c-29f6d4ce8546))
     (pad "2" thru_hole oval (at 12.7 0 270) (size 1.6 1.6) (drill 0.8) (layers *.Cu *.Mask)
-      (net 40 "Net-(Q40-Pad1)") (pintype "passive") (tstamp b1460a0b-e5e0-44a0-9c8e-f22af88ba60a))
+      (net 40 "Net-(R40-Pad2)") (pintype "passive") (tstamp b1460a0b-e5e0-44a0-9c8e-f22af88ba60a))
     (model "${KICAD6_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal.wrl"
       (offset (xyz 0 0 0))
       (scale (xyz 1 1 1))
